@@ -1,4 +1,4 @@
-﻿# Home
+﻿# はじめに
 
 ***
 ここでは、SIMVR向けアプリケーション開発についての使い方をまとめています。
@@ -42,13 +42,13 @@
 
 　・[UE4を用いて開発](# UE4を用いて開発)
 -->
-## SIMVRの使用上の注意事項について
+# SIMVRの使用上の注意事項について
 
 マニュアルは下記PDFを必ずご確認の上、安全にご利用ください。
 
 ダウンロード：[SIMVR_Manual.pdf]("[SIMVR-Tools/SIMVR_Manual.pdf at master · Wizapply/SIMVR-Tools · GitHub](https://github.com/Wizapply/SIMVR-Tools/blob/master/SIMVR_Manual.pdf)")
 
-### ホームポジションでの乗降
+## ホームポジションでの乗降
 
 製品が足場ユニットにしっかりと着地していることをホームポジションと言います。ホームポジションになっていることを必ず確認してから製品に搭乗してください。
 
@@ -56,7 +56,7 @@
 
 ![home02](resources/home/home02.jpg)
 
-### 緊急停止スイッチ＆電源
+## 緊急停止スイッチ＆電源
 
 SIMVRには緊急停止ボタンが付属しています。このボタンを押すと、SIMVRへの電源供給を止めることが可能です。また、ゲーム側で緊急停止ボタンが押されたことを検知することもできます。また、回すと電源がつくようにもなっております。
 
@@ -66,7 +66,7 @@ SIMVRには緊急停止ボタンが付属しています。このボタンを押
 
 ![EmergencyButton](resources/home/EmergencyButton.jpg)
 
-### SIMVRとアプリケーションの認証について
+## SIMVRとアプリケーションの認証について
 
 ![home03](resources/home/home03.jpg)
 
@@ -94,7 +94,7 @@ SIMVRには緊急停止ボタンが付属しています。このボタンを押
 
 ※開発者ライセンスを受けていれば、通常SIMVR筐体にシリアル番号が記載しております。
 
-### SIMVR動作パラメータについて
+## SIMVR動作パラメータについて
 
 SIMVRに与えるパラメータについての解説です。
 
@@ -133,7 +133,7 @@ SIMVRの状態についての解説です。
 
 また、ゲームエンジン内でユーティリティのスクリプトがこれらのパラメータを直接制御する場合がありますので、各種別途ご確認ください。
 
-### 加速度・最高速度について
+## 加速度・最高速度について
 
 加速度と最高速度の関係については、下記の図に示します。
 
@@ -148,7 +148,7 @@ SIMVRの状態についての解説です。
 **X [mm/s] = speed * 100**
 
 # SIMVR 6DOFにおけるのRotation、Gravityの違いについて
-### Rotation、Gravityの関係については、下記の図に示します。
+## Rotation、Gravityの関係については、下記の図に示します。
 
 ![home11](resources/home/home11.jpg)  
 
@@ -158,8 +158,8 @@ Sway、SurgeなどGravityで操作した場合は、加速度成分の立ち上�
 
 # SIMVRのツール群を利用について
 開発方法を選択してご確認ください。
-### [Windows APIで開発](WindowsAPI)
-### [Linux GCCで開発](LinuxGCC)
-### [Unity5を用いて開発](GEUnity)
-### [UnrealEngine 4を用いて開発](GEUE4)
+## [Windows APIで開発](WindowsAPI)
+## [Linux GCCで開発](LinuxGCC)
+## [Unity5を用いて開発](GEUnity)
+## [UnrealEngine 4を用いて開発](GEUE4)
 
