@@ -5,7 +5,7 @@
 
 初期セットアップからSIMVR動作までの流れを説明していきます。
 
-![logo](resources/home/logo.pn)
+![logo](resources/home/logo.png)
 
 <!-- 
 １．[SIMVR利用：はじめに](# Home)
