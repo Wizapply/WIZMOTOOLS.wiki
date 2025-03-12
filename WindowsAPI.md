@@ -6,9 +6,10 @@
 
 １．VisualStudio 2022以降をインストールします。[VisualStudioのインストールはこちらから]("https://visualstudio.microsoft.com/ja/downloads/")  
 ２．`WIZMOTOOLS`内にある`build_c++`をクリックします。  
+３．`build`≫`build_vs`≫`wizmo_app.sln`を開くと、下記画像が開かれます。  
 
 ![winapi01](resources/winapi/winapi01.png)
-３．`build`≫`build_vs`≫`wizmo_app.sln`を開くと、上記画像が開かれます。  
+
 ４．VisualStudioを開き、空の新規プロジェクトを作成します。  
 ５．空の新規プロジェクト作成後、`wismo_app`をコピー＆ペーストします。  
 ６．新規プロジェクトでビルドし、動くかを確認します。  
@@ -21,16 +22,16 @@
 
 ***
 
+下記画像では、WIZMOシステムがNULLの場合(初期化されていない場合)、終了します。  
+
 ![winapi02](resources/winapi/winapi02.png)
 
-上記画像では、WIZMOシステムがNULLの場合(初期化されていない場合)、終了します。  
-
 `char logbuffer[WIZMOSDK::Debug::WIZMOLOG_MAXCOUNT]`は、ログデータを保持するための格納するための配列です。  
+ 
+このコード行では、WIZMOのバックログデータ数を`GetBackLogDataAvailable関数`で取得し、データ数が0以上の場合に`GetBackLogData関数`で文字列バッファを取得します。C++標準ライブラリのstring変数に置き換え`std::cout`でコンソールに出力します。　　
 
-![winapi03](resources/winapi/winapi03.png)  
-このコード行では、WIZMOのバックログデータ数を`GetBackLogDataAvailable関数`で取得し、データ数が0以上の場合に`GetBackLogData関数`で文字列バッファを取得します。C++標準ライブラリのstring変数に置き換え`std::cout`でコンソールに出力します。
-
-　  
+![winapi03](resources/winapi/winapi03.png) 
+　　
 **int main**  
 ここでは、主にデバイスの設定と挙動を行うためのプログラムになっております。  
 
@@ -45,8 +46,8 @@
 
 **while文**では、各軸(RollやPitch)の値を入力し、`exit`が入力されると処理を終了しループを抜けます。  
 
+下記画像は、入力を直接受け取り、デバイスにすぐ反映させるための処理です。これにより、入力された値がYAWの角度に設定されます。　　
 ![winapi04](resources/winapi/winapi04.png)  
-上記画像は、入力を直接受け取り、デバイスにすぐ反映させるための処理です。これにより、入力された値がYAWの角度に設定されます。
 
 `g_pWIZMOSystem->SetOriginMode`メソッドは原点モードに設定します。原点モードは人の乗降時に使用し、`true`(有効化)することによって乗降し易い位置に停止します。この時、動作させるデータはすべて無視されます。 
 `false`(無効化)にすることで、入力した値(RollやPitch)で、通常の挙動をさせることができます。  
@@ -55,7 +56,7 @@
 
 `delete g_pWIZMOSystem`では、newで生成されたインスタンスをメモリから解放します。 
 
-![winapi05](resources/winapi/winapi05.png)  
-上記画像は、５秒間一時停止のち、コンソールに「WIZMO-SHUTDOWN」を表示させるための処理です。  
-  
+下記画像は、５秒間一時停止のち、コンソールに「WIZMO-SHUTDOWN」を表示させるための処理です。  
+![winapi05](resources/winapi/winapi05.png)　　
+
 ※SIMVRを実際に稼働させるためには、SIMVRを認証させる必要がありますので、[**こちら**](Home#simvr%E3%81%A8%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E8%AA%8D%E8%A8%BC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)をご確認くださいませ。
