@@ -28,7 +28,7 @@
 
 `char logbuffer[WIZMOSDK::Debug::WIZMOLOG_MAXCOUNT]`は、ログデータを保持するための格納するための配列です。  
  
-このコード行では、WIZMOのバックログデータ数を`GetBackLogDataAvailable関数`で取得し、データ数が0以上の場合に`GetBackLogData関数`で文字列バッファを取得します。C++標準ライブラリのstring変数に置き換え`std::cout`でコンソールに出力します。　　
+下記画像のコード行では、WIZMOのバックログデータ数を`GetBackLogDataAvailable関数`で取得し、データ数が0以上の場合に`GetBackLogData関数`で文字列バッファを取得します。C++標準ライブラリのstring変数に置き換え`std::cout`でコンソールに出力します。  
 
 ![winapi03](resources/winapi/winapi03.png)  
 
