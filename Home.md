@@ -147,7 +147,7 @@ SIMVRの状態についての解説です。
 
 **X [mm/s] = speed * 100**
 
-# SIMVR 6DOFにおけるのRotation、Gravityの違いについて
+# SIMVR 6DOFにおけるRotation、Gravityの違いについて
 ## Rotation、Gravityの関係については、下記の図に示します。
 
 ![home11](resources/home/home11.jpg)  
