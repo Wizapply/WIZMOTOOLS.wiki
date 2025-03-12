@@ -7,6 +7,7 @@
 
 ![logo](resources/home/logo.png)
 
+<!-- 
 １．[SIMVR利用：はじめに](# Home)
 
 　　ⅰ.[SIMVRの使用上の注意事項について](# SIMVRの使用上の注意事項について)
@@ -40,7 +41,7 @@
 　　　ⅲ.[WIZMOMoverについて](# WIZMOMoverについて)
 
 　・[UE4を用いて開発](# UE4を用いて開発)
-
+-->
 ## SIMVRの使用上の注意事項について
 
 マニュアルは下記PDFを必ずご確認の上、安全にご利用ください。
