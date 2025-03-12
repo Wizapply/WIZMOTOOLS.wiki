@@ -51,23 +51,23 @@
 
 製品が足場ユニットにしっかりと着地していることをホームポジションと言います。ホームポジションになっていることを必ず確認してから製品に搭乗してください。
 
-![home01](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/home01.jpg)
+![home01](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/home/home01.jpg)
 
-![home02](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/home02.jpg)
+![home02](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/home/home02.jpg)
 
 ### 緊急停止スイッチ＆電源
 
 SIMVRには緊急停止ボタンが付属しています。このボタンを押すと、SIMVRへの電源供給を止めることが可能です。また、ゲーム側で緊急停止ボタンが押されたことを検知することもできます。また、回すと電源がつくようにもなっております。
 
-![EmergencyButtonPicture](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/EmergencyButtonPicture.jpg)
+![EmergencyButtonPicture](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/home/EmergencyButtonPicture.jpg)
 
 ボタンは押下するとロックされます。矢印方向に回して、ロックを解除できます。
 
-![EmergencyButton](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/EmergencyButton.jpg)
+![EmergencyButton](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/home/EmergencyButton.jpg)
 
 ### SIMVRとアプリケーションの認証について
 
-![home03](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/home03.jpg)
+![home03](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/home/home03.jpg)
 
 実機で稼働させるためにライセンス認証が必要です。開発用としてご購入いただいたお持ちのSIMVRでのみご利用が認められておりますので、別のSIMVRによるビジネスや展示会等でご利用の際は追加でライセンスが必要です。
 
@@ -85,7 +85,9 @@ SIMVRには緊急停止ボタンが付属しています。このボタンを押
 
 ５．実行ファイルまたはプロジェクトファイルの直下にファイルを置きます。（常に置いておく必要があります。）
 
-![](C:\Users\WIZAPPLY-EVENT\AppData\Roaming\marktext\images\2024-10-10-14-58-05-image.png)
+![home04](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/home/home04.png)
+
+![home05](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/home/home05.png)
 
 ６．プログラム実行してSIMVRとの認証ができれば完了です。
 
@@ -134,7 +136,7 @@ SIMVRの状態についての解説です。
 
 加速度と最高速度の関係については、下記の図に示します。
 
-![home10](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/home10.jpg)
+![home10](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/home/home10.jpg)
 
 各アクチュエータ加速度の計算式は下記のとおりです。
 
@@ -146,7 +148,7 @@ SIMVRの状態についての解説です。
 
 # SIMVR 6DOFにおけるのRotation、Gravityの違いについて
 ### Rotation、Gravityの関係については、下記の図に示します。
-![home11](wiki/resources/home11.jpg)  
+![home11](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/home/home11.jpg) 
 Roll、PitchなどRotationで操作した場合は、逆向きの加速度成分が入ってしまいます。  
 Sway、SurgeなどGravityで操作した場合は、加速度成分の立ち上がりが早く、逆向きの成分が入ることは少なくなります。  
 傾きを利用した加速度を使用しない場合は、パラメータの「Gravity Motion Ratio」を0.0に設定してください。  
