@@ -22,13 +22,13 @@
 
 ***
 
-下記画像では、WIZMOシステムがNULLの場合(初期化されていない場合)、終了します。
+下記画像では、WIZMOシステムがNULLの場合(初期化されていない場合)、終了します。　　
 ![winapi02](resources/winapi/winapi02.png)
 
 `char logbuffer[WIZMOSDK::Debug::WIZMOLOG_MAXCOUNT]`は、ログデータを保持するための格納するための配列です。  
  
-下記画像のコード行では、WIZMOのバックログデータ数を`GetBackLogDataAvailable関数`で取得し、データ数が0以上の場合に`GetBackLogData関数`で文字列バッファを取得します。C++標準ライブラリのstring変数に置き換え`std::cout`でコンソールに出力します。
-![winapi03](resources/winapi/winapi03.png)  
+下記画像のコード行では、WIZMOのバックログデータ数を`GetBackLogDataAvailable関数`で取得し、データ数が0以上の場合に`GetBackLogData関数`で文字列バッファを取得します。C++標準ライブラリのstring変数に置き換え`std::cout`でコンソールに出力します。　　
+![winapi03](resources/winapi/winapi03.png)
 
 **int main**  
 ここでは、主にデバイスの設定と挙動を行うためのプログラムになっております。  
