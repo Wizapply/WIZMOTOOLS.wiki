@@ -14,22 +14,22 @@ https://unity3d.com/jp/get-unity/update
 
 ![unity02.png](resources/unity/unity02.png)  
   
-![unity02.png](resources/unity/unity03.png)  
+![unity03.png](resources/unity/unity03.png)  
   
-![unity02.png](resources/unity/unity04.png)  
-
-４．Unity、`hierarchy`内を右クリックし`CreateEnpty`をクリック、空のゲームオブジェクトを作成します。
-
-![Unity1_WIZMOTOOLS.png](C:\Users\WIZAPPLY-EVENT\Desktop\picture\Unity1_WIZMOTOOLS.png)
-
-５．先ほど作成したゲームオブジェクトを選択し、右の`Inspector`→`AddComponent`よりWIZMOControllerを検索クリックします。
-
-![Unity2_WIZMOTOOLS.png](C:\Users\WIZAPPLY-EVENT\Desktop\picture\Unity2_WIZMOTOOLS.png)
-
-６．先ほど作成したゲームオブジェクトを選択してパラメータを調整します。Unity実行中でもパラメータは動的に調整可能です。
-
-![Unity3_WIZMOTOOLS.png](C:\Users\WIZAPPLY-EVENT\Desktop\picture\Unity3_WIZMOTOOLS.png)
-
+![unity04.png](resources/unity/unity04.png)  
+  
+４．Unity、`hierarchy`内を右クリックし`CreateEnpty`をクリック、空のゲームオブジェクトを作成します。  
+  
+![Unity05.png](resources/unity/unity05.png)  
+  
+５．先ほど作成したゲームオブジェクトを選択し、右の`Inspector`→`AddComponent`よりWIZMOControllerを検索クリックします。  
+  
+![Unity06.png](resources/unity/unity06.png)  
+  
+６．先ほど作成したゲームオブジェクトを選択してパラメータを調整します。Unity実行中でもパラメータは動的に調整可能です。  
+  
+![Unity07.png](resources/unity/unity07.png)  
+  
 ７．Unityを実行して問題なく稼働するか確認します。
 
 ※SIMVRを実際に稼働させるためには、SIMVRを認証させる必要がありますので、[こちら](https://github.com/Wizapply/WIZMOTOOLS?tab=readme-ov-file)
