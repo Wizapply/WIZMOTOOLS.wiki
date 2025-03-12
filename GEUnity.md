@@ -13,9 +13,9 @@ https://unity3d.com/jp/get-unity/update
 ３．ダウンロード、解凍したWIZMOTOOLSの中にある　`build_unity`→`wizmo-tools.unitypackage`をUnityプロジェクトにインポートします。  
 
 ![unity02.png](resources/unity/unity02.png)  
-
+  
 ![unity02.png](resources/unity/unity03.png)  
-
+  
 ![unity02.png](resources/unity/unity04.png)  
 
 ４．Unity、`hierarchy`内を右クリックし`CreateEnpty`をクリック、空のゲームオブジェクトを作成します。
