@@ -149,7 +149,7 @@ SIMVRの状態についての解説です。
 # SIMVR 6DOFにおけるのRotation、Gravityの違いについて
 ### Rotation、Gravityの関係については、下記の図に示します。
 
-![home11](/resources/home/home11.jpg)  
+![home11](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/home/home11.jpg)  
 
 Roll、PitchなどRotationで操作した場合は、逆向きの加速度成分が入ってしまいます。  
 Sway、SurgeなどGravityで操作した場合は、加速度成分の立ち上がりが早く、逆向きの成分が入ることは少なくなります。  
