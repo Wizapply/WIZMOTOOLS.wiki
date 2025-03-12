@@ -30,8 +30,8 @@
  
 このコード行では、WIZMOのバックログデータ数を`GetBackLogDataAvailable関数`で取得し、データ数が0以上の場合に`GetBackLogData関数`で文字列バッファを取得します。C++標準ライブラリのstring変数に置き換え`std::cout`でコンソールに出力します。　　
 
-![winapi03](resources/winapi/winapi03.png) 
-　　
+![winapi03](resources/winapi/winapi03.png)  
+
 **int main**  
 ここでは、主にデバイスの設定と挙動を行うためのプログラムになっております。  
 
@@ -46,7 +46,7 @@
 
 **while文**では、各軸(RollやPitch)の値を入力し、`exit`が入力されると処理を終了しループを抜けます。  
 
-下記画像は、入力を直接受け取り、デバイスにすぐ反映させるための処理です。これにより、入力された値がYAWの角度に設定されます。　　
+下記画像は、入力を直接受け取り、デバイスにすぐ反映させるための処理です。これにより、入力された値がYAWの角度に設定されます。  
 ![winapi04](resources/winapi/winapi04.png)  
 
 `g_pWIZMOSystem->SetOriginMode`メソッドは原点モードに設定します。原点モードは人の乗降時に使用し、`true`(有効化)することによって乗降し易い位置に停止します。この時、動作させるデータはすべて無視されます。 
