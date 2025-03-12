@@ -51,7 +51,7 @@
 
 製品が足場ユニットにしっかりと着地していることをホームポジションと言います。ホームポジションになっていることを必ず確認してから製品に搭乗してください。
 
-![home01](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/home/home01.jpg)
+![home01](https://github.com/Wizapply/SIMVR-Tools/blob/master/wiki/resources/home/home01.jpg)
 
 ![home02](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/home/home02.jpg)
 
