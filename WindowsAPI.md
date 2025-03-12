@@ -27,7 +27,7 @@
 
 `char logbuffer[WIZMOSDK::Debug::WIZMOLOG_MAXCOUNT]`は、ログデータを保持するための格納するための配列です。  
 
-![winapi03](resources/winapi/winapi03.png)
+![winapi03](resources/winapi/winapi03.png)  
 このコード行では、WIZMOのバックログデータ数を`GetBackLogDataAvailable関数`で取得し、データ数が0以上の場合に`GetBackLogData関数`で文字列バッファを取得します。C++標準ライブラリのstring変数に置き換え`std::cout`でコンソールに出力します。
 
 　  
@@ -45,7 +45,7 @@
 
 **while文**では、各軸(RollやPitch)の値を入力し、`exit`が入力されると処理を終了しループを抜けます。  
 
-![winapi04](resources/winapi/winapi04.png)
+![winapi04](resources/winapi/winapi04.png)  
 上記画像は、入力を直接受け取り、デバイスにすぐ反映させるための処理です。これにより、入力された値がYAWの角度に設定されます。
 
 `g_pWIZMOSystem->SetOriginMode`メソッドは原点モードに設定します。原点モードは人の乗降時に使用し、`true`(有効化)することによって乗降し易い位置に停止します。この時、動作させるデータはすべて無視されます。 
@@ -55,7 +55,7 @@
 
 `delete g_pWIZMOSystem`では、newで生成されたインスタンスをメモリから解放します。 
 
-![winapi05](resources/winapi/winapi05.png)
+![winapi05](resources/winapi/winapi05.png)  
 上記画像は、５秒間一時停止のち、コンソールに「WIZMO-SHUTDOWN」を表示させるための処理です。  
   
 ※SIMVRを実際に稼働させるためには、SIMVRを認証させる必要がありますので、[**こちら**](Home#simvr%E3%81%A8%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E8%AA%8D%E8%A8%BC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)をご確認くださいませ。
