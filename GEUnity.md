@@ -5,30 +5,32 @@
 １．WIZMOTOOLS.zipをダウンロード、解凍します。
 　https://github.com/Wizapply/WIZMOTOOLS
 
-![Download_WIZMOTOOLS.png](C:\Users\WIZAPPLY-EVENT\Desktop\picture\Download_WIZMOTOOLS.png)
+![unity01](resources/unity/unity01.png)
 
 ２．Unityをインストールします。Personal版も対応しております。
 https://unity3d.com/jp/get-unity/update
 
-３．ダウンロード、解凍したWIZMOTOOLSの中にある　`puts build_unity`→`puts wizmo-tools`をクリックします。
+３．ダウンロード、解凍したWIZMOTOOLSの中にある　`build_unity`→`wizmo-tools.unitypackage`をUnityプロジェクトにインポートします。  
 
-![UnityOpen_WIZMOTOOLS.png](C:\Users\WIZAPPLY-EVENT\Desktop\picture\UnityOpen_WIZMOTOOLS.png)
+![unity02.png](resources/unity/unity02.png)  
 
-４．ファイルをすべてインポートします。
+![unity02.png](resources/unity/unity03.png)  
 
-５．Unity、`puts hierarchy`内を右クリックし`puts CreateEnpty`をクリック、空のゲームオブジェクトを作成します。
+![unity02.png](resources/unity/unity04.png)  
+
+４．Unity、`hierarchy`内を右クリックし`CreateEnpty`をクリック、空のゲームオブジェクトを作成します。
 
 ![Unity1_WIZMOTOOLS.png](C:\Users\WIZAPPLY-EVENT\Desktop\picture\Unity1_WIZMOTOOLS.png)
 
-６．先ほど作成したゲームオブジェクトを選択し、右の`puts Inspector`→`puts AddComponent`よりWIZMOControllerを検索クリックします。
+５．先ほど作成したゲームオブジェクトを選択し、右の`Inspector`→`AddComponent`よりWIZMOControllerを検索クリックします。
 
 ![Unity2_WIZMOTOOLS.png](C:\Users\WIZAPPLY-EVENT\Desktop\picture\Unity2_WIZMOTOOLS.png)
 
-７．先ほど作成したゲームオブジェクトを選択してパラメータを調整します。Unity実行中でもパラメータは動的に調整可能です。
+６．先ほど作成したゲームオブジェクトを選択してパラメータを調整します。Unity実行中でもパラメータは動的に調整可能です。
 
 ![Unity3_WIZMOTOOLS.png](C:\Users\WIZAPPLY-EVENT\Desktop\picture\Unity3_WIZMOTOOLS.png)
 
-８．Unityを実行して問題なく稼働するか確認します。
+７．Unityを実行して問題なく稼働するか確認します。
 
 ※SIMVRを実際に稼働させるためには、SIMVRを認証させる必要がありますので、[こちら](https://github.com/Wizapply/WIZMOTOOLS?tab=readme-ov-file)
 をご確認くださいませ。
