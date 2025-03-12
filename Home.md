@@ -1,12 +1,11 @@
 ﻿# Home
 
 ***
-テスト
 ここでは、SIMVR向けアプリケーション開発についての使い方をまとめています。
 
 初期セットアップからSIMVR動作までの流れを説明していきます。
 
-![logo](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/logo.png)
+![logo](https://github.com/Wizapply/SIMVR-Tools/wiki/resources/home/logo.png)
 
 １．[SIMVR利用：はじめに](# Home)
 
