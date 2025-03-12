@@ -22,49 +22,49 @@
 1. [**こちら**](https://github.com/Wizapply/SIMVR-Tools/wiki/GEUnity)のwikiを参照して、Unity向けにセットアップを行います。
 
 2. Unityエディタのメニューバーから`GameObject`→`SIMVR`→`Add SIMVRSystem Object`をクリックしてシーンにSIMVRSystemを追加します。
-![timeline01](resources/timeline01.png)  
+![timeline01](resources/timline/timeline01.png)  
 
 3. Sceneに追加されたSIMVRSystemのInspectorウィンドウで`SIMVR Mover`を右クリックし`Remove Component`を選択します。
 
-![timeline02](resources/timeline02.png)  
+![timeline02](resources/timline/timeline02.png)  
 
 4. `Add Component`をクリックし、`SIMVR Time Line Mover`をSIMVRSystem GameObjectにアタッチします。
 
-![timeline03](resources/timeline03.png)  
+![timeline03](resources/timline/timeline03.png)  
 
 5. SIMVR Time Line MoverでSIMVRのシリンダーの速度をScene実行中に変更させたい場合は`Speed Change`のチェックボックスをONにします。同様に、加速度を変更させたい場合は`Accelerate Change`をONにします。
 
-![timeline04](resources/timeline04.png)  
+![timeline04](resources/timline/timeline04.png)  
 
 6. Projectウィンドウで右クリックし、`Create`→`Timeline`を選択します。
 
-![timeline05](resources/timeline05.png)  
+![timeline05](resources/timline/timeline05.png)  
 
 7. Unityエディタのメニューバーから`Window`→`Sequencing`→`Timeline`を選択し、Timelineウィンドウを表示させます。
 
-![timeline06](resources/timeline06.png)  
-![timeline07](resources/timeline07.png)  
+![timeline06](resources/timline/timeline06.png)  
+![timeline07](resources/timline/timeline07.png)  
 
 8. Timelineウィンドウから`Add`→`Playable Track`を選択し、Trackを作成します。
 
-![timeline08](resources/timeline08.png)  
+![timeline08](resources/timline/timeline08.png)  
 
 9. Trackを右クリックし、`Add Clip`から任意のClipを選択し、Timelineに配置します。
 
-![timeline09](resources/timeline09.png)
+![timeline09](resources/timline/timeline09.png)
 
 10. 配置したそれぞれのクリップのパラメータを設定します。
 ***各クリップごとに必ずMoverを設定をしてください***
 
-![timeline21](resources/timeline21.png)
+![timeline21](resources/timline/timeline21.png)
 
 11. SIMVRSystemのInspectorウィンドウで. `Add Component`をクリックし、`Playable Director`をアタッチします。
 
-![timeline10](resources/timeline10.png)
+![timeline10](resources/timline/timeline10.png)
 
 12.  手順6で作成したTimelineを`Playable Director`の`Playable`に設定します。
 
-![timeline11](resources/timeline11.png)
+![timeline11](resources/timline/timeline11.png)
 
 13.  Sceneを実行して、SIMVRが正常に動作するか確認します。
 
@@ -73,7 +73,7 @@
 ※Scene実行時には、毎回SIMVRとの接続処理を行うため、約2秒のロード時間が発生します。その際に受け取った信号は破棄しますので、ご注意ください。
 
 ## SIMVRPlayableAsset
-![timeline12](resources/timeline12.png)
+![timeline12](resources/timline/timeline12.png)
 
 SIMVRTimeLineMoverに直接値を入力をするPlayableTrackです。
 
@@ -94,7 +94,7 @@ SIMVRTimeLineMoverに直接値を入力をするPlayableTrackです。
 
 
 ## SIMVRPAUniformMotion
-![timeline13](resources/timeline13.png)
+![timeline13](resources/timline/timeline13.png)
 
 OnBehaviourPlay時のSIMVR Controllerから取得したから軸位置から、Positionに設定した位置までをTrackのDurationの時間を使って補完移動するPlayableTrackです。
 
@@ -106,7 +106,7 @@ OnBehaviourPlay時のSIMVR Controllerから取得したから軸位置から、P
 | Position | 0.0 | Trackの時間を使って移動させたい軸の位置を設定します。　最小値-1.0,最大値1.0です。  |
 
 ## SIMVRPATweenMotion
-![timeline14](resources/timeline14.png)
+![timeline14](resources/timline/timeline14.png)
 
 Startpositionから、Endpositionに設定した位置までをTrackのDurationの時間を使って補完移動するPlayableTrackです。
 
@@ -120,7 +120,7 @@ Startpositionから、Endpositionに設定した位置までをTrackのDuration�
 | Continuous Flg | FALSE | チェックをつけると、StartPositionを無視して、OnBehaviourPlay時のSIMVR Controllerから取得したから軸位置を開始位置に設定します。  |
 
 ## SIMVRPASpeed
-![timeline15](resources/timeline15.png)
+![timeline15](resources/timline/timeline15.png)
 
 Timeline実行中にSIMVRのシリンダーの速度を動的に変更するPlayableTrackです。
 
@@ -133,7 +133,7 @@ Timeline実行中にSIMVRのシリンダーの速度を動的に変更するPlay
 | Revert Flg  | FALSE | チェックをつけると、OnBehaviourPlay時のシリンダーの速度を保持し、OnBehaviourPause時に保持した速度に戻します。  |
 
 ## SIMVRPAAcceleration
-![timeline16](resources/timeline16.png)
+![timeline16](resources/timline/timeline16.png)
 
 Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するPlayableTrackです。
 
@@ -146,7 +146,7 @@ Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するP
 | Revert Flg  | FALSE | チェックをつけると、OnBehaviourPlay時のシリンダーの加速度を保持し、OnBehaviourPause時に保持した加速度に戻します。  |
 
 ## SIMVRPASinWave
-![timeline17](resources/timeline17.png)
+![timeline17](resources/timline/timeline17.png)
 
 開始角度と終了角度を設定したSin波を作成するPlayableTrackです。
 
@@ -162,7 +162,7 @@ Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するP
 | Pingpong Flg  | FALSE | チェックをつけると、End Angleに到達後、Start Angleまで往復します。Randの周期はStartAngleまで戻るまでが1周期となります。|
 
 ## SIMVRPACosWave
-![timeline18](resources/timeline18.png)
+![timeline18](resources/timline/timeline18.png)
 
 開始角度と終了角度を設定したCos波を作成するPlayableTrackです。
 
@@ -178,7 +178,7 @@ Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するP
 | Pingpong Flg  | FALSE | チェックをつけると、End Angleに到達後、Start Angleまで往復します。Randの周期はStartAngleまで戻るまでが1周期となります。|
 
 ## SIMVRPAQuake
-![timeline19](resources/timeline19.png)
+![timeline19](resources/timline/timeline19.png)
 
 最大値と最小値を設定したランダムな振動を作成するPlayableTrackです。
 
@@ -191,7 +191,7 @@ Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するP
 | Min | -1.0 | 乱数の最大値を設定します。  |
 
 ## SIMVRPASpring
-![timeline20](resources/timeline20.png)
+![timeline20](resources/timline/timeline20.png)
 
 バネのような動きを作成するPlayableTrackです。
 
