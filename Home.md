@@ -160,6 +160,6 @@ Sway、SurgeなどGravityで操作した場合は、加速度成分の立ち上�
 開発方法を選択してご確認ください。
 ### [Windows APIで開発](WindowsAPI)
 ### [Linux GCCで開発](LinuxGCC)
-### [Unity5を用いて開発](GEUnity)
-### [UnrealEngine 4を用いて開発](GEUE4)
+### [Unity6を用いて開発](GEUnity)
+### [UnrealEngine 5を用いて開発](GEUE4)
 
