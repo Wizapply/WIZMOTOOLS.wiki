@@ -3,22 +3,23 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-- [SIMVR用Timelineのセットアップ](TimeLine-Unity2017#simvr%E7%94%A8timeline%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
-- [SIMVRPlayableAsset](TimeLine-Unity2017#simvrplayableasset)
-- [SIMVRPAUniformMotion](TimeLine-Unity2017#simvrpauniformmotion)
-- [SIMVRPATweenMotion](TimeLine-Unity2017#simvrpatweenmotion)
-- [SIMVRPASpeed](TimeLine-Unity2017#simvrpaspeed)
-- [SIMVRPAAcceleration](TimeLine-Unity2017#simvrpaacceleration)
-- [SIMVRPASinWave](TimeLine-Unity2017#simvrpasinwave)
-- [SIMVRPACosWave](TimeLine-Unity2017#simvrpacoswave)
-- [SIMVRPAQuake](TimeLine-Unity2017#simvrpaquake)
-- [SIMVRPASpring](TimeLine-Unity2017#simvrpaspring)
+- [Timelineを用いた開発(Unity2020以降)](#timelineを用いた開発unity2020以降)
+  - [SIMVR用Timelineのセットアップ](#simvr用timelineのセットアップ)
+  - [SIMVRPlayableAsset](#simvrplayableasset)
+  - [SIMVRPAUniformMotion](#simvrpauniformmotion)
+  - [SIMVRPATweenMotion](#simvrpatweenmotion)
+  - [SIMVRPASpeed](#simvrpaspeed)
+  - [SIMVRPAAcceleration](#simvrpaacceleration)
+  - [SIMVRPASinWave](#simvrpasinwave)
+  - [SIMVRPACosWave](#simvrpacoswave)
+  - [SIMVRPAQuake](#simvrpaquake)
+  - [SIMVRPASpring](#simvrpaspring)
 
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## SIMVR用Timelineのセットアップ
-1. [**こちら**](https://github.com/Wizapply/SIMVR-Tools/wiki/GEUnity)のwikiを参照して、Unity向けにセットアップを行います。
+1. [**こちら**](https://github.com/Wizapply/WIZMOTOOLS/wiki/GEUnity)のwikiを参照して、Unity向けにセットアップを行います。
 
 2. Unity、`hierarchy`内を右クリックし`CreateEnpty`をクリック、空のゲームオブジェクトを作成します。
 ![timeline01](resources/timline/timeline01.png)  
