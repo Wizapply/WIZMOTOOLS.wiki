@@ -1,4 +1,4 @@
-﻿# Timelineを用いた開発(Unity2017以降)
+﻿# Timelineを用いた開発(Unity2020以降)
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -87,11 +87,8 @@ SIMVRTimeLineMoverに直接値を入力をするPlayableTrackです。
 | Heave Behavior Force | 0.0 | 上下移動で上下Ｇを制御します。初期値は0.0,最小値-1.0,最大値1.0です。 |
 | Sway Behavior Force | 0.0 | SIMVR正面から見て、左右回転で左右Ｇを制御します。初期値は0.0,最小値-1.0,最大値1.0です。 |
 | Surge Behavior Force | 0.0 |SIMVR正面から見て、前後回転で前後Ｇを制御します。初期値は0.0,最小値-1.0,最大値1.0です。 |
-| Speed Axis　123 | 1 | 4本のシリンダのうち、縦に伸びている3本のシリンダの速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。 |
-| Accele Axis 123 | 0.5 | 本のシリンダのうち、縦に伸びている3本のシリンダの加速度および減速度を制御します。初期値は0.5,最小値0.0,最大値1.0です。 |
-| Speed Axis4　| 1.0 | 4本のシリンダのうち、横に伸びている1本のシリンダの速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。 |
-| Accele Axis4　| 0.5 | 4本のシリンダのうち、横に伸びている1本のシリンダの加速度および減速度を制御します。初期値は0.5,最小値0.0,最大値1.0です。 |
-
+| Speed | 0.667 | アクチェータの速度を制御します。初期値は0.667,最小値0.0,最大値1.0です。 |
+| Accele | 0.5 | アクチェータのの加速度および減速度を制御します。初期値は0.5,最小値0.0,最大値1.0です。 |
 
 ## SIMVRPAUniformMotion
 ![timeline13](resources/timline/timeline13.png)
@@ -128,8 +125,7 @@ Timeline実行中にSIMVRのシリンダーの速度を動的に変更するPlay
 |-----------|-----------|:------------|
 | Mover |  | HierarchyのWIZMOControllerを追加したGameobjectを設定します。 |
 | Csvrownum | 0 | 外部csv接続番号です。(未実装) |
-| Speed Axis　123 | 0.5 | 4本のシリンダのうち、縦に伸びている3本のシリンダの速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。  |
-| Speed Axis　4| 0.5 | 4本のシリンダのうち、横に伸びている1本のシリンダの速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。 |
+| Speed | 0.5 | アクチェータの速度を制御します。初期値は0.5,最小値0.0,最大値1.0です。  |
 | Revert Flg  | FALSE | チェックをつけると、OnBehaviourPlay時のシリンダーの速度を保持し、OnBehaviourPause時に保持した速度に戻します。  |
 
 ## SIMVRPAAcceleration
@@ -141,9 +137,8 @@ Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するP
 |-----------|-----------|:------------|
 | Mover |  | HierarchyのWIZMOControllerを追加したGameobjectを設定します。 |
 | Csvrownum | 0 | 外部csv接続番号です。(未実装) |
-| Accelerate Axis　123 | 0.5 | 4本のシリンダのうち、縦に伸びている3本のシリンダの加速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。  |
-| Accelerate Axis　4| 0.5 | 4本のシリンダのうち、横に伸びている1本のシリンダの加速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。 |
-| Revert Flg  | FALSE | チェックをつけると、OnBehaviourPlay時のシリンダーの加速度を保持し、OnBehaviourPause時に保持した加速度に戻します。  |
+| Accelerate Axis | 0.5 | アクチェータの加速度を制御します。初期値は0.5,最小値0.0,最大値1.0です。  |
+| Revert Flg  | FALSE | チェックをつけると、OnBehaviourPlay時のアクチェータの加速度を保持し、OnBehaviourPause時に保持した加速度に戻します。  |
 
 ## SIMVRPASinWave
 ![timeline17](resources/timline/timeline17.png)
