@@ -32,7 +32,7 @@ https://unity3d.com/jp/get-unity/update
   
 ７．Unityを実行して問題なく稼働するか確認します。
 
-※SIMVRを実際に稼働させるためには、SIMVRを認証させる必要がありますので、[こちら](https://github.com/Wizapply/WIZMOTOOLS?tab=readme-ov-file)
+※SIMVRを実際に稼働させるためには、SIMVRを認証させる必要がありますので、[こちら]("https://github.com/Wizapply/WIZMOTOOLS?tab=readme-ov-file#%E9%96%8B%E7%99%BA%E5%90%91%E3%81%91%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6")
 をご確認くださいませ。
 
 ## WIZMOControllerについて

@@ -58,4 +58,4 @@
 下記画像は、５秒間一時停止のち、コンソールに「WIZMO-SHUTDOWN」を表示させるための処理です。  
 ![winapi05](resources/winapi/winapi05.png)　　
 
-※SIMVRを実際に稼働させるためには、SIMVRを認証させる必要がありますので、[**こちら**](Home#simvr%E3%81%A8%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E8%AA%8D%E8%A8%BC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)をご確認くださいませ。
+※SIMVRを実際に稼働させるためには、SIMVRを認証させる必要がありますので、[こちら]("https://github.com/Wizapply/WIZMOTOOLS?tab=readme-ov-file#%E9%96%8B%E7%99%BA%E5%90%91%E3%81%91%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6")をご確認くださいませ。
