@@ -2,7 +2,7 @@
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
+<!-- TODO:SIMVRって書いてあるところをWIZMOに変更する -->
 
 - [SIMVR用Timelineのセットアップ](TimeLine-Unity2017#simvr%E7%94%A8timeline%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
 - [SIMVRPlayableAsset](TimeLine-Unity2017#simvrplayableasset)
@@ -21,18 +21,18 @@
 ## SIMVR用Timelineのセットアップ
 1. [**こちら**](https://github.com/Wizapply/SIMVR-Tools/wiki/GEUnity)のwikiを参照して、Unity向けにセットアップを行います。
 
-2. Unityエディタのメニューバーから`GameObject`→`SIMVR`→`Add SIMVRSystem Object`をクリックしてシーンにSIMVRSystemを追加します。
+2. Unity、`hierarchy`内を右クリックし`CreateEnpty`をクリック、空のゲームオブジェクトを作成します。
 ![timeline01](resources/timline/timeline01.png)  
 
-3. Sceneに追加されたSIMVRSystemのInspectorウィンドウで`SIMVR Mover`を右クリックし`Remove Component`を選択します。
+1. 先ほど作成したゲームオブジェクトを選択し、右の`Inspector`→`AddComponent`よりWIZMOControllerを検索クリックします。  
 
 ![timeline02](resources/timline/timeline02.png)  
 
-4. `Add Component`をクリックし、`SIMVR Time Line Mover`をSIMVRSystem GameObjectにアタッチします。
+1. `Add Component`をクリックし、`WIZMO Time Line Mover`をGameObjectにアタッチします。
 
 ![timeline03](resources/timline/timeline03.png)  
 
-5. SIMVR Time Line MoverでSIMVRのシリンダーの速度をScene実行中に変更させたい場合は`Speed Change`のチェックボックスをONにします。同様に、加速度を変更させたい場合は`Accelerate Change`をONにします。
+1. WIZMO Time Line MoverでSIMVRのシリンダーの速度をScene実行中に変更させたい場合は`Speed Change`のチェックボックスをONにします。同様に、加速度を変更させたい場合は`Accelerate Change`をONにします。
 
 ![timeline04](resources/timline/timeline04.png)  
 
@@ -45,7 +45,7 @@
 ![timeline06](resources/timline/timeline06.png)  
 ![timeline07](resources/timline/timeline07.png)  
 
-8. Timelineウィンドウから`Add`→`Playable Track`を選択し、Trackを作成します。
+8. Timelineウィンドウから`＋`→`Playable Track`を選択し、Trackを作成します。
 
 ![timeline08](resources/timline/timeline08.png)  
 
@@ -54,11 +54,11 @@
 ![timeline09](resources/timline/timeline09.png)
 
 10. 配置したそれぞれのクリップのパラメータを設定します。
-***各クリップごとに必ずMoverを設定をしてください***
+***各クリップごとに必ずMoverを設定をしてください（Moverの設定は手順12後に可能です）***
 
 ![timeline21](resources/timline/timeline21.png)
 
-11. SIMVRSystemのInspectorウィンドウで. `Add Component`をクリックし、`Playable Director`をアタッチします。
+11. GameobjectのInspectorウィンドウで. `Add Component`をクリックし、`Playable Director`をアタッチします。
 
 ![timeline10](resources/timline/timeline10.png)
 
@@ -79,7 +79,7 @@ SIMVRTimeLineMoverに直接値を入力をするPlayableTrackです。
 
 | パラメータ名 | デフォルト | 解説 |
 |-----------|-----------|:------------|
-| Mover |  | HierarchyのSIMVRSystemを設定します。 |
+| Mover |  | HierarchyのWIZMOControllerを追加したGameobjectを設定します。 |
 | Csvrownum | 0 | 外部csv接続番号です。(未実装) |
 | Roll Behavior Force | 0.0 | SIMVR正面から見て、左右回転を制御します。初期値は0.0、最小値-1.0,最大値1.0です。 |
 | Pitch Behavior Force | 0.0 | SIMVR正面から見て、前後回転を制御します。初期値は0.0、最小値-1.0,最大値1.0です。 |
@@ -100,7 +100,7 @@ OnBehaviourPlay時のSIMVR Controllerから取得したから軸位置から、P
 
 | パラメータ名 | デフォルト | 解説 |
 |-----------|-----------|:------------|
-| Mover |  | HierarchyのSIMVRSystemを設定します。 |
+| Mover |  | HierarchyのWIZMOControllerを追加したGameobjectを設定します。 |
 | Csvrownum | 0 | 外部csv接続番号です。(未実装) |
 | Axis |  | Roll,Pitch,Yaw,Heave,Sway,Surgeから任意の軸を選択します。　|
 | Position | 0.0 | Trackの時間を使って移動させたい軸の位置を設定します。　最小値-1.0,最大値1.0です。  |
@@ -112,7 +112,7 @@ Startpositionから、Endpositionに設定した位置までをTrackのDuration�
 
 | パラメータ名 | デフォルト | 解説 |
 |-----------|-----------|:------------|
-| Mover |  | HierarchyのSIMVRSystemを設定します。 |
+| Mover |  | HierarchyのWIZMOControllerを追加したGameobjectを設定します。 |
 | Csvrownum | 0 | 外部csv接続番号です。(未実装) |
 | Axis |  | Roll,Pitch,Yaw,Heave,Sway,Surgeから任意の軸を選択します。　|
 | Start Position | 0.0 | Trackの時間を使って移動させたい軸の位置を設定します。　最小値-1.0,最大値1.0です。  |
@@ -126,7 +126,7 @@ Timeline実行中にSIMVRのシリンダーの速度を動的に変更するPlay
 
 | パラメータ名 | デフォルト | 解説 |
 |-----------|-----------|:------------|
-| Mover |  | HierarchyのSIMVRSystemを設定します。 |
+| Mover |  | HierarchyのWIZMOControllerを追加したGameobjectを設定します。 |
 | Csvrownum | 0 | 外部csv接続番号です。(未実装) |
 | Speed Axis　123 | 0.5 | 4本のシリンダのうち、縦に伸びている3本のシリンダの速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。  |
 | Speed Axis　4| 0.5 | 4本のシリンダのうち、横に伸びている1本のシリンダの速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。 |
@@ -139,7 +139,7 @@ Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するP
 
 | パラメータ名 | デフォルト | 解説 |
 |-----------|-----------|:------------|
-| Mover |  | HierarchyのSIMVRSystemを設定します。 |
+| Mover |  | HierarchyのWIZMOControllerを追加したGameobjectを設定します。 |
 | Csvrownum | 0 | 外部csv接続番号です。(未実装) |
 | Accelerate Axis　123 | 0.5 | 4本のシリンダのうち、縦に伸びている3本のシリンダの加速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。  |
 | Accelerate Axis　4| 0.5 | 4本のシリンダのうち、横に伸びている1本のシリンダの加速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。 |
@@ -152,7 +152,7 @@ Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するP
 
 | パラメータ名 | デフォルト | 解説 |
 |-----------|-----------|:------------|
-| Mover |  | HierarchyのSIMVRSystemを設定します。 |
+| Mover |  | HierarchyのWIZMOControllerを追加したGameobjectを設定します。 |
 | Csvrownum | 0 | 外部csv接続番号です。(未実装) |
 | Axis |  | Roll,Pitch,Yaw,Heave,Sway,Surgeから任意の軸を選択します。　|
 | Step | 1.0 | Start AngleからEnd Angleまでどれくらいの角度で刻んでいくのかを設定します。  |
@@ -168,7 +168,7 @@ Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するP
 
 | パラメータ名 | デフォルト | 解説 |
 |-----------|-----------|:------------|
-| Mover |  | HierarchyのSIMVRSystemを設定します。 |
+| Mover |  | HierarchyのWIZMOControllerを追加したGameobjectを設定します。|
 | Csvrownum | 0 | 外部csv接続番号です。(未実装) |
 | Axis |  | Roll,Pitch,Yaw,Heave,Sway,Surgeから任意の軸を選択します。　|
 | Step | 1.0 | Start AngleからEnd Angleまでどれくらいの角度で刻んでいくのかを設定します。  |
@@ -184,7 +184,7 @@ Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するP
 
 | パラメータ名 | デフォルト | 解説 |
 |-----------|-----------|:------------|
-| Mover |  | HierarchyのSIMVRSystemを設定します。 |
+| Mover |  | HierarchyのWIZMOControllerを追加したGameobjectを設定します。 |
 | Csvrownum | 0 | 外部csv接続番号です。(未実装) |
 | Axis |  | Roll,Pitch,Yaw,Heave,Sway,Surgeから任意の軸を選択します。　|
 | Max | 1.0 | 乱数の最大値を設定します。  |
@@ -197,7 +197,7 @@ Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するP
 
 | パラメータ名 | デフォルト | 解説 |
 |-----------|-----------|:------------|
-| Mover |  | HierarchyのSIMVRSystemを設定します。 |
+| Mover |  | HierarchyのWIZMOControllerを追加したGameobjectを設定します。 |
 | Csvrownum | 0 | 外部csv接続番号です。(未実装) |
 | Power | 0.0 | バネが引っ張られる強さを設定します。初期値は0.0,最小値-5.0,最大値5.0です。 |
 | Accel Factor | 0.0 |  バネの加速度を設定します。 初期値は0.0,最小値-1.0,最大値1.0です。 |
