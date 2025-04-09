@@ -68,7 +68,7 @@ WIZMOをオープンし動作可能モードにする
 void Close();  
 **引数**
 
-**説明**
+**説明**  
 WIZMOを閉じる
 
 ---
@@ -88,87 +88,87 @@ packet　　パケット
 void SetCallbackUpdateFunction(void(*func)());  
 **引数**  
 func　　呼び出す関数  
-**説明**
+**説明**  
 コールバック関数メソッド  
 	
 ---
 **メソッド名**
 #### SetOriginMode
-**Ｃ言語記述**
-void SetOriginMode(bool value);
-**引数**
-value　　モードON or OFF
-**説明**
+**Ｃ言語記述**  
+void SetOriginMode(bool value);  
+**引数**  
+value　　モードON or OFF  
+**説明**  
 乗降モード設定	
 
 ---
 **メソッド名**
 #### GetOriginMode
-**Ｃ言語記述**
-bool GetOriginMode();
-**引数**
+**Ｃ言語記述**  
+bool GetOriginMode();  
+**引数**  
 
-**説明**
+**説明**  
 現在の乗降モード取得
 	
 ---
 **メソッド名**
 #### SetAxisProcessingMode
-**Ｃ言語記述**
-void SetAxisProcessingMode(bool value);
-**引数**
-value　　モードON or OFF
-**説明**
+**Ｃ言語記述**  
+void SetAxisProcessingMode(bool value);  
+**引数**  
+value　　モードON or OFF  
+**説明**  
 軸プロセスモード設定（自動計算）
 
 ---
 **メソッド名**
 #### GetAxisProcessingMode
-**Ｃ言語記述**
-bool GetAxisProcessingMode();
-**引数**
+**Ｃ言語記述**  
+bool GetAxisProcessingMode();  
+**引数**  
 
-**説明**
+**説明**  
 現在の軸プロセスモードを取得
 
 ---
 **メソッド名**
 #### SetSpeedGainMode
-**Ｃ言語記述**
-void SetSpeedGainMode(WIZMOSpeedGain value);
-**引数**
-value　　ゲインモード一覧(WIZMOSpeedGain)
-**説明**
-速度ゲインモード設定	
+**Ｃ言語記述**  
+void SetSpeedGainMode(WIZMOSpeedGain value);  
+**引数**  
+value　　ゲインモード一覧(WIZMOSpeedGain)  
+**説明**  
+速度ゲインモード設定
 
 ---		
 **メソッド名**
 #### GetSpeedGainMode
-**Ｃ言語記述**
-WIZMOSpeedGain GetSpeedGainMode();
-**引数**
+**Ｃ言語記述**  
+WIZMOSpeedGain GetSpeedGainMode();  
+**引数**  
 
-**説明**
+**説明**  
 現在の速度ゲインモードを取得
 	
 ---		
 **メソッド名**
 #### GetAppCode
-**Ｃ言語記述**
-const char* GetAppCode() const;
-**引数**
+**Ｃ言語記述**  
+const char* GetAppCode() const;  
+**引数**  
 
-**説明**
+**説明**  
 現在接続されているアプリコードを取得
 
 ---		
 **メソッド名**
 #### GetWIZMOSerialNumber
-**Ｃ言語記述**
-const char* GetWIZMOSerialNumber() const;
-**引数**
+**Ｃ言語記述**  
+const char* GetWIZMOSerialNumber() const;  
+**引数**  
 
-**説明**
+**説明**  
 現在接続されているシリアル番号を取得
 
 ---		
@@ -176,59 +176,59 @@ const char* GetWIZMOSerialNumber() const;
 
 **Ｃ言語記述**
 #### State GetState();
-**引数**
+**引数**  
 
-**説明**
+**説明**  
 デバイスの状態を取得
 
 ---		
 **メソッド名**
 #### GetWIZMOStatus
-**Ｃ言語記述**
-bool GetWIZMOStatus();
-**引数**
+**Ｃ言語記述**  
+bool GetWIZMOStatus();  
+**引数**  
 
-**説明**
+**説明**  
 ライブラリが動作中かどうか	
 
 ---		
 **メソッド名**
-#### GetWIZMODevice
-**Ｃ言語記述**
-WIZMODevice GetWIZMODevice();
-**引数**
+#### GetWIZMODevice  
+**Ｃ言語記述**  
+WIZMODevice GetWIZMODevice();  
+**引数**  
 
-**説明**
+**説明**  
 接続されているデバイスの種類を取得
 
 ---	
 **メソッド名**
-#### GetVersion
-**Ｃ言語記述**
-const char* GetVersion() const;
-**引数**
+#### GetVersion  
+**Ｃ言語記述**  
+const char* GetVersion() const;  
+**引数**  
 
-**説明**
+**説明**  
 ライブラリのバージョンを取得
 
 ---	
 **メソッド名**
 #### IsRunning
-**Ｃ言語記述**
-bool IsRunning() const;
-**引数**
+**Ｃ言語記述**  
+bool IsRunning() const;  
+**引数**  
 
-**説明**
+**説明**  
 デバイスが動作中かどうかを返す
 
 ---	
 **メソッド名**
 #### GetStatusEXT4
-**Ｃ言語記述**
-int GetStatusEXT4() const;
-**引数**
+**Ｃ言語記述**  
+int GetStatusEXT4() const;  
+**引数**  
 
-**説明**
+**説明**  
 外部データを取得
 
 ---		
