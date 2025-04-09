@@ -64,32 +64,32 @@ WIZMOをオープンし動作可能モードにする
 ---
 **メソッド名**
 #### Close
-**Ｃ言語記述**
-void Close();
+**Ｃ言語記述**  
+void Close();  
 **引数**
 
 **説明**
-WIZMOを閉じる	
+WIZMOを閉じる
 
 ---
 **メソッド名**
-#### Write
-**Ｃ言語記述**
-int Write(const WIZMODataPacket* packet);
-**引数**
-packet　　パケット
-**説明**
-アクチュエータ制御にパケットの書き込み送信
+#### Write  
+**Ｃ言語記述**  
+int Write(const WIZMODataPacket* packet);  
+**引数**  
+packet　　パケット  
+**説明**  
+アクチュエータ制御にパケットの書き込み送信  
 
 ---
 **メソッド名**
 #### SetCallbackUpdateFunction
-**Ｃ言語記述**
-void SetCallbackUpdateFunction(void(*func)());
-**引数**
-func　　呼び出す関数	
+**Ｃ言語記述**  
+void SetCallbackUpdateFunction(void(*func)());  
+**引数**  
+func　　呼び出す関数  
 **説明**
-コールバック関数メソッド
+コールバック関数メソッド  
 	
 ---
 **メソッド名**
