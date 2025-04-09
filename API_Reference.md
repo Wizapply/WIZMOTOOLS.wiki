@@ -52,14 +52,14 @@ packet.axis[1] = 0.0f;
 
 **メソッド名**
 #### Open
-**Ｃ言語記述**
-void Open(const char* appCode);
-void Open(const char* appCode, const char* assign);
-**引数**
-appCode　　アプリコード
-assign　　シリアル番号でデバイスを指定
-**説明**
-WIZMOをオープンし動作可能モードにする
+**Ｃ言語記述**  
+void Open(const char* appCode);  
+void Open(const char* appCode, const char* assign);  
+**引数**  
+appCode　　アプリコード  
+assign　　シリアル番号でデバイスを指定  
+**説明**  
+WIZMOをオープンし動作可能モードにする  
 
 ---
 **メソッド名**
