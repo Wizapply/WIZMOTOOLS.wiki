@@ -32,7 +32,7 @@ packet.axis[1] = 0.0f;
 　
 **メンバ名**  
 | 型 | 名前 | 説明 |
-|-----------|-----------|:------------|
+|-----------|-----------|------------|
 | float |axis[WIZMODATA_AXIS_SIZE]  | 軸位置[配列]:0.0～1.0 |
 | float | speedAxis[WIZMODATA_AXIS_SIZE] | 軸速度[配列]:0.0～1.0 |
 | float | accelAxis | 軸加速度レート:0.0～1.0 |
