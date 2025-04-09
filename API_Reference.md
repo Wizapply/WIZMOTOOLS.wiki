@@ -22,15 +22,15 @@
 
 ---
 # WIZMODataPacket 構造体
-**メソッド名**
-_simvr_data_packet ー WIZMO Data packet（データパケット）
-**Ｃ言語記述**
-WIZMODataPacket packet;
-packet.axis[0] = 0.0f;
-packet.axis[1] = 0.0f;
-...
+**メソッド名**  
+_simvr_data_packet ー WIZMO Data packet（データパケット）  
+**Ｃ言語記述**  
+WIZMODataPacket packet;  
+packet.axis[0] = 0.0f;  
+packet.axis[1] = 0.0f;  
+...  
 　
-**メンバ名**
+**メンバ名**  
 | 型 | 名前 | 説明 |
 |-----------|-----------|:------------|
 | float |axis[WIZMODATA_AXIS_SIZE]  | 軸位置[配列]:0.0～1.0 |
