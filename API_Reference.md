@@ -67,7 +67,7 @@ WIZMOをオープンし動作可能モードにする
 **Ｃ言語記述**  
 void Close();  
 **引数**
-
+無し  
 **説明**  
 WIZMOを閉じる
 
@@ -107,7 +107,7 @@ value　　モードON or OFF
 **Ｃ言語記述**  
 bool GetOriginMode();  
 **引数**  
-
+無し  
 **説明**  
 現在の乗降モード取得
 	
@@ -127,7 +127,7 @@ value　　モードON or OFF
 **Ｃ言語記述**  
 bool GetAxisProcessingMode();  
 **引数**  
-
+無し  
 **説明**  
 現在の軸プロセスモードを取得
 
@@ -147,7 +147,7 @@ value　　ゲインモード一覧(WIZMOSpeedGain)
 **Ｃ言語記述**  
 WIZMOSpeedGain GetSpeedGainMode();  
 **引数**  
-
+無し  
 **説明**  
 現在の速度ゲインモードを取得
 	
@@ -157,7 +157,7 @@ WIZMOSpeedGain GetSpeedGainMode();
 **Ｃ言語記述**  
 const char* GetAppCode() const;  
 **引数**  
-
+無し  
 **説明**  
 現在接続されているアプリコードを取得
 
@@ -167,7 +167,7 @@ const char* GetAppCode() const;
 **Ｃ言語記述**  
 const char* GetWIZMOSerialNumber() const;  
 **引数**  
-
+無し  
 **説明**  
 現在接続されているシリアル番号を取得
 
@@ -177,7 +177,7 @@ const char* GetWIZMOSerialNumber() const;
 **Ｃ言語記述**
 #### State GetState();
 **引数**  
-
+無し  
 **説明**  
 デバイスの状態を取得
 
@@ -187,7 +187,7 @@ const char* GetWIZMOSerialNumber() const;
 **Ｃ言語記述**  
 bool GetWIZMOStatus();  
 **引数**  
-
+無し  
 **説明**  
 ライブラリが動作中かどうか	
 
@@ -197,7 +197,7 @@ bool GetWIZMOStatus();
 **Ｃ言語記述**  
 WIZMODevice GetWIZMODevice();  
 **引数**  
-
+無し  
 **説明**  
 接続されているデバイスの種類を取得
 
@@ -207,7 +207,7 @@ WIZMODevice GetWIZMODevice();
 **Ｃ言語記述**  
 const char* GetVersion() const;  
 **引数**  
-
+無し  
 **説明**  
 ライブラリのバージョンを取得
 
@@ -217,7 +217,7 @@ const char* GetVersion() const;
 **Ｃ言語記述**  
 bool IsRunning() const;  
 **引数**  
-
+無し  
 **説明**  
 デバイスが動作中かどうかを返す
 
@@ -227,7 +227,7 @@ bool IsRunning() const;
 **Ｃ言語記述**  
 int GetStatusEXT4() const;  
 **引数**  
-
+無し  
 **説明**  
 外部データを取得
 
