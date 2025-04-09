@@ -66,7 +66,7 @@ WIZMOをオープンし動作可能モードにする
 #### Close
 **Ｃ言語記述**  
 void Close();  
-**引数**
+**引数**  
 無し  
 **説明**  
 WIZMOを閉じる
@@ -173,9 +173,9 @@ const char* GetWIZMOSerialNumber() const;
 
 ---		
 **メソッド名**
-
+#### State GetState
 **Ｃ言語記述**
-#### State GetState();
+State GetState();
 **引数**  
 無し  
 **説明**  
